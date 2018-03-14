@@ -1,2 +1,3 @@
 # Welcome to the Spoon-Knife wiki!
-this is the documentation
+1. Edit file
+2. Add `variables`
